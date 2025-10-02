@@ -1,4 +1,9 @@
 {
   "name": "Revisao",
-  "slug": "Revisao"
+  "slug": "Revisao",
+    "plugins": [
+    "expo-router",
+    "expo-sqlite"
+  ],
+  "scheme": "telas"
 }
